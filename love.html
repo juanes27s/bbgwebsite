@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Baby Girl ❤️</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: 'Georgia', serif;
+    background: linear-gradient(to bottom, #fff0f5, #ffe4ec);
+    overflow-x: hidden;
+    color: #333;
+    scroll-behavior: smooth;
+}
+
+section {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 60px 20px;
+    text-align: center;
+    position: relative;
+    z-index: 2;
+}
+
+.container {
+    max-width: 800px;
+    background: rgba(255,255,255,0.6);
+    padding: 40px;
+    border-radius: 25px;
+    backdrop-filter: blur(10px);
+    box-shadow: 0 20px 60px rgba(0,0,0,0.15);
+}
+
+h1 {
+    font-size: 3.2rem;
+}
+
+h2 {
+    font-size: 2.2rem;
+    margin-bottom: 20px;
+    color: #ff4f81;
+}
+
+p {
+    font-size: 1.15rem;
+    line-height: 1.9;
+    white-space: pre-line;
+}
+
+.hero {
+    background: linear-gradient(to right, #ff758c, #ff7eb3);
+    color: white;
+}
+
+.photo {
+    margin: 25px 0;
+}
+
+.photo img {
+    width: 100%;
+    max-width: 420px;
+    border-radius: 20px;
+    box-shadow: 0 15px 40px rgba(0,0,0,0.25);
+}
+
+.fade {
+    opacity: 0;
+    transform: translateY(40px);
+    transition: all 1.2s ease;
+}
+
+.fade.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+button {
+    padding: 12px 28px;
+    border: none;
+    border-radius: 30px;
+    background: white;
+    color: #ff4f81;
+    font-size: 1rem;
+    cursor: pointer;
+    margin-top: 20px;
+    transition: 0.3s;
+}
+
+button:hover {
+    transform: scale(1.1);
+}
+
+#passwordScreen {
+    position: fixed;
+    width: 100%;
+    height: 100vh;
+    background: linear-gradient(to right, #ff758c, #ff7eb3);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    color: white;
+    z-index: 10;
+}
+
+input {
+    padding: 10px;
+    border-radius: 20px;
+    border: none;
+    text-align: center;
+    margin-top: 10px;
+}
+
+.counter {
+    font-size: 1.4rem;
+    margin-top: 20px;
+}
+
+#finalMessage {
+    display: none;
+    font-size: 1.6rem;
+    margin-top: 30px;
+    color: #ff4f81;
+    animation: fadeIn 2s ease forwards;
+}
+
+#bluetoofMessage {
+    display: none;
+    margin-top: 20px;
+    font-size: 1.2rem;
+    color: #ff4f81;
+    animation: fadeIn 1.5s ease forwards;
+}
+
+.bluetoof {
+    cursor: pointer;
+    font-weight: bold;
+}
+
+@keyframes fadeIn {
+    from {opacity: 0;}
+    to {opacity: 1;}
+}
+
+/* Floating petals */
+.petal {
+    position: fixed;
+    top: -50px;
+    font-size: 24px;
+    animation: fall linear forwards;
+    z-index: 1;
+    pointer-events: none;
+}
+
+@keyframes fall {
+    to {
+        transform: translateY(110vh) rotate(360deg);
+        opacity: 0;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div id="passwordScreen">
+    <h1>Para mi corazón de melon ❤️</h1>
+    <input type="password" id="passwordInput" placeholder="Enter password">
+    <button onclick="checkPassword()">Enter</button>
+</div>
+
+<div id="mainContent" style="display:none;">
+
+<section class="hero">
+<div class="container">
+<h1>Our Love Story ❤️</h1>
+<div class="counter" id="daysMarried"></div>
+<a href="#howWeMet"><button>Start Our Journey</button></a>
+</div>
+</section>
+
+<section id="howWeMet">
+<div class="container fade">
+<h2>How We Met 📚</h2>
+<div class="photo"><img src="photo1.jpg"></div>
+<p>
+As we talk about all the time, we met in high school. Seeing different people over the years but personally, and secretly, I always wanted you. It was not yet the time for us to be with one another.
+
+Fast forward a few years and an embarrassing Instagram DM, God finally gave me the greatest gift He has ever granted me. You. I finally had the opportunity to take you out on a date.
+</p>
+</div>
+</section>
+
+<section>
+<div class="container fade">
+<h2>Our First Date 💞</h2>
+<div class="photo"><img src="photo2.jpg"></div>
+<p>
+I remember stressing about what I was gonna wear, how I would look and what you would think about me after several years without seeing each other. Little did I know you were also nervous and just as stressed as to what you would wear.
+
+Come dinnertime, it was as if we were best friends in high school and picked up right where we left off. Like we were long lost siblings or something, the connection was there instantly and now I look back and know that it is because God saved you for me until that evening.
+</p>
+</div>
+</section>
+
+<section>
+<div class="container fade">
+<h2>The Moment I Knew 🔐</h2>
+<div class="photo"><img src="photo3.jpg"></div>
+<p>
+Sitting in my car yapping with you after dinner was the moment I knew you were the woman I wanted to spend the rest of my life with. That I would want to have dates like that with ONLY YOU for the rest of my life.
+
+Funny enough we still do have dates like that and yap continuously just like on that first date.
+</p>
+</div>
+</section>
+
+<section>
+<div class="container fade">
+<h2>The Proposal 💍</h2>
+<div class="photo"><img src="photo4.jpg"></div>
+<p>
+After some time dating and getting to know each other better, learning more and making sure we shared the same values and morals, I wanted to wait no longer.
+
+I wanted to get on one knee in front of you and marry you and show you I was fully committed to you. I was ready to commit my entire life to you; my body, my thoughts and my life, I was ready to commit everything to you.
+
+I had your parents' blessing, I had our parents support. Though when they realized I wanted to do it sooner rather than later, and it took some people time to see that my intentions were really pure and under the guidance of my family and most importantly by God, it all came together beautifully.
+
+Even with you knowing and realizing you were going to be proposed to, planning ahead of time where it would happen, what I would bring to make it happen, what flowers, and how I would have everyone there to witness our special moment.
+
+I will always remember how much thought and meticulous thinking went into designing your ring. The day I proposed will forever be one of the most special days because it meant that you were just as committed to me as I was and am to you.
+</p>
+</div>
+</section>
+
+<section>
+<div class="container fade">
+<h2>Our Wedding Day 👰🏻‍♀️🤵🏻</h2>
+<div class="photo"><img src="photo5.jpg"></div>
+<p>
+February 15, 2025 — the day we stood before God, our families, and promised forever.
+
+The day I married my best friend. The day our lives became one. The day I became the luckiest man alive. I was so nervous about what could go wrong, but that day couldn't have been more perfect. Standing before our friends and family, making a promise to each other before God, easily the best day of my life. (I am crying typing this)
+</p>
+</div>
+</section>
+
+<section>
+<div class="container fade">
+<h2>From Two to Three 👶🏻</h2>
+<div class="photo"><img src="photo6.jpg"></div>
+<p>
+The day we went from two to three.
+
+The day our son was born was the day our love multiplied. Watching you become a mother made me fall in love with you all over again.
+
+Seeing you hold him, care for him, and love him the way you do reminds me daily that I chose the perfect woman to build a life with.
+</p>
+</div>
+</section>
+
+<section>
+<div class="container fade">
+<h2>Forever With You</h2>
+<p>
+No matter what this life brings, I choose you.  
+Today. Tomorrow. Always.  
+
+Happy Anniversary, my beautiful wife. ❤️
+(And Happy Valentine's Day <33)
+</p>
+
+<button onclick="showFinal()">One Last Thing</button>
+
+<div id="finalMessage">
+<span class="bluetoof" onclick="showBluetoof()">Bluetoof Connected 🛜</span>
+
+<div id="bluetoofMessage">
+Telepathic link established...  
+
+We thought the same thing again, didn’t we?  
+
+I love you more than words, more than logic, more than this code could ever express.
+</div>
+
+<br><br>
+In every lifetime.  
+In every universe.  
+It will always be you, mi amor.
+</div>
+
+</div>
+</section>
+
+</div>
+
+<script>
+function checkPassword() {
+    const password = document.getElementById("passwordInput").value.trim();
+    if(password === "02152025" || password === "02/15/2025") {
+        document.getElementById("passwordScreen").style.display = "none";
+        document.getElementById("mainContent").style.display = "block";
+        startPetals();
+    } else {
+        alert("Hint: The day we became one ❤️");
+    }
+}
+
+function showFinal() {
+    document.getElementById("finalMessage").style.display = "block";
+}
+
+function showBluetoof() {
+    document.getElementById("bluetoofMessage").style.display = "block";
+}
+
+const weddingDate = new Date("2025-02-15");
+const today = new Date();
+const diffTime = today - weddingDate;
+const diffDays = Math.floor(diffTime / (1000 * 60 * 60 * 24));
+document.getElementById("daysMarried").innerText =
+"We have been married for " + diffDays + " days ❤️";
+
+const faders = document.querySelectorAll('.fade');
+const observer = new IntersectionObserver(entries => {
+    entries.forEach(entry => {
+        if(entry.isIntersecting) {
+            entry.target.classList.add('visible');
+        }
+    });
+});
+faders.forEach(fade => observer.observe(fade));
+
+/* PETALS USING YOUR PNG IMAGES */
+const petalImages = ["photo7.png","photo8.png","photo9.png","photo10.png"];
+
+function startPetals() {
+    setInterval(() => {
+        const petal = document.createElement("img");
+        petal.src = petalImages[Math.floor(Math.random() * petalImages.length)];
+        petal.classList.add("petal");
+
+        petal.style.left = Math.random() * 100 + "vw";
+        petal.style.width = 20 + Math.random() * 30 + "px";
+        petal.style.opacity = 0.4 + Math.random() * 0.3;
+        petal.style.animationDuration = (5 + Math.random() * 5) + "s";
+
+        document.body.appendChild(petal);
+
+        setTimeout(() => {
+            petal.remove();
+        }, 10000);
+    }, 500);
+}
+</script>
+
+</body>
+</html>
